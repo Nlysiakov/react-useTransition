@@ -8,9 +8,10 @@ export function generateProducts(): Product[] {
   return products;
 }
 
+
 export function filterProducts(filterTerm: string, dummyProducts: Product[]) {
-  if (!filterTerm) {
-    return dummyProducts;
-  }
-  return dummyProducts.filter(({ name }) => name.includes(filterTerm));
+    if (!filterTerm) {
+      return dummyProducts;
+    }
+    return dummyProducts.filter(({ name }) => name.includes(filterTerm));
 }
